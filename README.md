@@ -2,9 +2,6 @@
 
 # Kiyamet-Hatti: Digital HAM Station & Protocol Encyclopedia
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 <div align="center">
 
 ![Kiyamet-Hatti Banner](assets/banner.svg)
